@@ -1,0 +1,72 @@
+[
+  {
+    "id": "lg-55-b6e-oled",
+    "product": "LG 55-inch B6E OLED AI 4K TV (OLED55B6EUA)",
+    "store": "Best Buy",
+    "url": "https://www.bestbuy.com/product/lg-55-class-b6e-oled-ai-4k-smart-webos-tv-with-perfect-black-and-vivid-color-2026/JJ8VPZZ7PZ",
+    "sale": 699.99,
+    "usual": 1399.99,
+    "discount": 50,
+    "category": "TVs",
+    "verdict": "NEW LOW",
+    "verdictWhy": "Half price on a current-year OLED model makes it the best entry point.",
+    "checkedAt": "2026-11-28T13:30:00Z",
+    "source": "The Gadgeteer"
+  },
+  {
+    "id": "sony-65-bravia-6-oled",
+    "product": "Sony 65-inch BRAVIA 6 OLED 4K TV (K65A60)",
+    "store": "Amazon",
+    "url": "https://www.amazon.com/Sony-BRAVIA-Google-Gemini-K-65A60/dp/B0HB8LR4QF",
+    "sale": 1198.0,
+    "usual": 1999.99,
+    "discount": 40,
+    "category": "TVs",
+    "verdict": "STRONG DEAL",
+    "verdictWhy": "Deep discount on a 65-inch Google TV with four HDMI 2.1 ports.",
+    "checkedAt": "2026-11-28T13:30:00Z",
+    "source": "PC Guide"
+  },
+  {
+    "id": "samsung-65-s90h-oled",
+    "product": "Samsung 65-inch S90H OLED 4K TV (QN65S90HAEXZA)",
+    "store": "Amazon",
+    "url": "https://www.amazon.com/dp/B0GPY4Y2VF",
+    "sale": 1397.99,
+    "usual": 2699.99,
+    "discount": 48,
+    "category": "TVs",
+    "verdict": "NEW LOW",
+    "verdictWhy": "Substantial price drop on Samsung's anti-glare OLED display.",
+    "checkedAt": "2026-11-28T13:30:00Z",
+    "source": "The Gadgeteer"
+  },
+  {
+    "id": "lg-65-c6-oled",
+    "product": "LG 65-inch C6 OLED 4K TV",
+    "store": "Amazon",
+    "url": "https://www.amazon.com/dp/B0GRK5D3RW",
+    "sale": 1349.99,
+    "usual": 2699.99,
+    "discount": 50,
+    "category": "TVs",
+    "verdict": "NEW LOW",
+    "verdictWhy": "Half off for LG's flagship 65-inch C6 OLED with superior brightness.",
+    "checkedAt": "2026-11-28T13:30:00Z",
+    "source": "PC Guide"
+  },
+  {
+    "id": "samsung-65-the-frame",
+    "product": "Samsung 65-inch The Frame TV (2025)",
+    "store": "Amazon",
+    "url": "https://www.amazon.com/dp/B0DXMR856R",
+    "sale": 898.0,
+    "usual": 1499.99,
+    "discount": 40,
+    "category": "TVs",
+    "verdict": "STRONG DEAL",
+    "verdictWhy": "40% off turns the popular art-display TV into a compelling living room buy.",
+    "checkedAt": "2026-11-28T13:30:00Z",
+    "source": "CNN Underscored"
+  }
+]
